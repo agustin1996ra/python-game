@@ -1,8 +1,11 @@
 import pygame
+from typing import Tuple
+
 
 class CircleShape(pygame.sprite.Sprite):
+    containers: Tuple[pygame.sprite.Group, ...]
     def __init__(self, x, y, radius):
-        if hasattr(self, "continers"):
+        if hasattr(self, "containers"):
             super().__init__(self.containers)
         else:
             super().__init__()
